@@ -1553,14 +1553,6 @@ func (t *TimeStamps) UnmarshalJSON(b []byte) error {
 	return nil
 }
 
-// An Assets struct contains assets and labels used in the rich presence "playing .." Game
-type Assets struct {
-	LargeImageID string `json:"large_image,omitempty"`
-	SmallImageID string `json:"small_image,omitempty"`
-	LargeText    string `json:"large_text,omitempty"`
-	SmallText    string `json:"small_text,omitempty"`
-}
-
 // MemberFlags represent flags of a guild member.
 // https://discord.com/developers/docs/resources/guild#guild-member-object-guild-member-flags
 type MemberFlags int
@@ -2255,7 +2247,7 @@ type Activity struct {
 	// Timestamps TimeStamps `json:"timestamps,omitempty"`
 	// Emoji         Emoji        `json:"emoji,omitempty"`
 	// Party         Party        `json:"party,omitempty"`
-	Assets Assets `json:"assets,omitempty"`
+	// Assets        Assets       `json:"assets,omitempty"`
 	// Secrets       Secrets      `json:"secrets,omitempty"`
 	// Instance      bool         `json:"instance,omitempty"`
 	// Flags         int          `json:"flags,omitempty"`
